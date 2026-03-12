@@ -1,0 +1,36 @@
+.card {
+  width: 200px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  text-align: center;
+  background: #fff;
+}
+
+.card-foto {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card-nome {
+  margin: 10px 0;
+  font-size: 18px;
+  color: black;
+  font-family: "Roboto", sans-serif;
+}
+
+.card-botao {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  font-family: "Roboto", sans-serif;
+}
+
+.card-botao:hover {
+  background: #0056b3;
+}
